@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PLAVE Workflow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">PLAVE</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Overview</a></li>
+    <li><a href="themes.html">Keywords</a></li>
+    <li><a href="papers.html">Papers</a></li>
+    <li><a href="scenarios.html">Scenarios</a></li>
+    <li><a href="datasets.html">Datasets</a></li>
+    <li><a class="active" href="workflow.html">Workflow</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+  <section class="section">
+    <h1>System Workflow</h1>
+    <p class="section-desc">
+      This workflow illustrates how the PLAVE system integrates diagnostic assessment,
+      adaptive learning strategies, and AI tutoring to deliver personalized mathematics education
+      aligned with the Vietnam MOET curriculum.
+    </p>
+  </section>
+
+  <section class="workflow-container">
+
+    <div class="workflow-step">
+      <h3>1. Student Interaction</h3>
+      <p>
+        The learning process begins when a student logs into the system and attempts
+        diagnostic or practice exercises.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>2. Diagnostic Assessment</h3>
+      <p>
+        The system evaluates the student's responses to identify mastery levels
+        for individual mathematical skills.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>3. Student Knowledge Modeling</h3>
+      <p>
+        Bayesian Knowledge Tracing (BKT) updates the student's knowledge state,
+        estimating the probability of mastery for each skill.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>4. Skill Graph Analysis</h3>
+      <p>
+        A directed skill graph ensures prerequisite relationships are respected,
+        preventing students from advancing without foundational understanding.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step highlight">
+      <h3>5. Adaptive Learning System (ALS)</h3>
+      <p>
+        Based on mastery estimates and curriculum constraints,
+        the ALS generates a personalized learning path and selects appropriate exercises.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>6. Socratic AI Tutoring</h3>
+      <p>
+        When students struggle, the AI tutor guides them using Socratic questioning
+        rather than providing direct answers.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>7. Feedback & Performance Logging</h3>
+      <p>
+        Student performance, time-on-task, and error patterns are logged
+        to continuously refine the student model.
+      </p>
+    </div>
+
+    <div class="workflow-arrow">↓</div>
+
+    <div class="workflow-step">
+      <h3>8. Model Update & Iteration</h3>
+      <p>
+        The system updates predictions and adapts future learning paths,
+        forming a continuous improvement loop.
+      </p>
+    </div>
+
+  </section>
+</main>
+
+<footer class="footer">
+  <p>PLAVE Project – Literature Review Presentation</p>
+</footer>
+
+</body>
+</html>
